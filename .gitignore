@@ -1,0 +1,7 @@
+.idea/
+Bin/
+
+*.slnx
+*.sln
+*.vcxproj
+*.vcxproj.*
