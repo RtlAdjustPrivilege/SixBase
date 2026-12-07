@@ -16,7 +16,7 @@ workspace "SixBase"
 
 OutputDir = "%{cfg.buildcfg}-%{cfg.architecture}"
 
-CppVersion = "C++20"
+CppVersion = "C++26"
 MSVCToolset = "v145"
 
 project "SixBase"

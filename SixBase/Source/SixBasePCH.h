@@ -4,11 +4,20 @@
 
 #include <iostream>
 #include <fstream>
+#include <format>
+#include <string>
+#include <string_view>
+#include <utility>
 
 #include <thread>
 #include <chrono>
 
+#include <cassert>
+#include <concepts>
 #include <memory>
+#include <typeindex>
+#include <unordered_map>
+#include <vector>
 
 namespace SixBase
 {
